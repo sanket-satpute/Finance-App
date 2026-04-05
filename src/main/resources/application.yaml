@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: FinanceApp
+  datasource:
+    url: jdbc:mysql://localhost:3306/finance_db
+    username: root
+    password: root
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+app:
+  jwt:
+    secret: dGhpc0lzQVNlY3VyZUtleUZvckpXVFNpZ25pbmcxMjM0NTY3ODk=
+    expiration-ms: 86400000
